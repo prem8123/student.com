@@ -1,0 +1,5 @@
+{
+  "name": "Student.com",
+  "description": "A full-stack web application to manage student results, including admin login, adding students, entering marks, and viewing results.",
+  "requestFramePermissions": []
+}
